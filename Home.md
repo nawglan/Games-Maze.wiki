@@ -1,3 +1,4 @@
+# Goals
 * iterator for solving the maze
 * customizable entry and exit points
 * a few more algorithms
