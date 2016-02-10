@@ -1,4 +1,3 @@
-Goals:
 * iterator for solving the maze
 * customizable entry and exit points
 * many more grid types (polar / hexagon, etc)
